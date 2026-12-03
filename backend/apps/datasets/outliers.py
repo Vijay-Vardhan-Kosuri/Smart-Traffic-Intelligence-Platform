@@ -12,3 +12,10 @@ def detect_iqr_outliers(series: pd.Series) -> dict:
     low, high = q1 - 1.5 * iqr, q3 + 1.5 * iqr
     cnt = int(((clean < low) | (clean > high)).sum())
     return {"outlier_count": cnt, "lower_bound": round(low, 2), "upper_bound": round(high, 2)}
+
+
+def clip_series_outliers(series: pd.Series) -> pd.Series:
+    bounds = detect_iqr_outliers(series)
+    if bounds["lower_bound"] is None:
+        return series
+    return pd.to_numeric(series, errors="coerce").clip(bounds["lower_bound"], bounds["upper_bound"])
