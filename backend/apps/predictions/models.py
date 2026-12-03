@@ -77,3 +77,6 @@ class PeakTrafficForecast(models.Model):
     class Meta:
         db_table = "pred_peak_forecasts"
         ordering = ["forecast_timestamp"]
+        indexes = [
+            models.Index(fields=["city", "horizon_type", "forecast_timestamp"], name="idx_fc_city_hor_ts"),
+        ]
