@@ -49,6 +49,7 @@ class AccidentRecord(models.Model):
         indexes = [
             models.Index(fields=["city", "severity"]),
             models.Index(fields=["road_segment", "occurred_at"]),
+            models.Index(fields=["city", "latitude", "longitude"], name="idx_acc_city_coords"),
         ]
 
 
