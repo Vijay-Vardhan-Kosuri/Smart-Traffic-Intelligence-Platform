@@ -26,6 +26,9 @@ class AuditLog(models.Model):
     class Meta:
         db_table = "system_audit_logs"
         ordering = ["-created_at"]
+        indexes = [
+            models.Index(fields=["module", "action_type", "-created_at"], name="idx_audit_mod_act_dt"),
+        ]
 
     def __str__(self):
         return f"[{self.created_at}] {self.actor_username or 'system'} - {self.action_type}"
