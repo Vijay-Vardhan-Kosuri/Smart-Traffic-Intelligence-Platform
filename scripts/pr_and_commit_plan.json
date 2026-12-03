@@ -1,0 +1,1791 @@
+{
+  "summary": {
+    "total_prs": 118,
+    "total_commits": 129,
+    "by_member": {
+      "member1": {
+        "role": "Developer 1 \u2014 Backend Core, RBAC, Auth, Audit, Alerts, Reports & Tests",
+        "pr_count": 34,
+        "commit_count": 37
+      },
+      "member2": {
+        "role": "Developer 2 \u2014 Geospatial, Traffic Search, Clustering, Datasets, ML & Routing",
+        "pr_count": 40,
+        "commit_count": 48
+      },
+      "member3": {
+        "role": "Developer 3 \u2014 Frontend UI/UX, Maps, Charts, Dashboards, Admin UI & Docs",
+        "pr_count": 44,
+        "commit_count": 44
+      }
+    }
+  },
+  "by_developer": {
+    "member1": [
+      {
+        "pr_number": 1,
+        "member": "member1",
+        "branch": "chore/git-ignore-and-env-template-part1-001",
+        "title": "chore(repo): add python, node, and ml artifact gitignore rules",
+        "commits": [
+          {
+            "message": "chore(repo): add python, node, and ml artifact gitignore rules",
+            "files": [
+              ".gitignore (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 2,
+        "member": "member1",
+        "branch": "chore/git-ignore-and-env-template-part2-002",
+        "title": "chore(config): add .env.example template for MySQL, JWT, and Celery",
+        "commits": [
+          {
+            "message": "chore(config): add .env.example template for MySQL, JWT, and Celery",
+            "files": [
+              ".env.example (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 4,
+        "member": "member1",
+        "branch": "chore/backend-requirements-and-manage-part1-004",
+        "title": "chore(backend): pin Django, DRF, XGBoost, GeoPandas, and ReportLab packages",
+        "commits": [
+          {
+            "message": "chore(backend): pin Django, DRF, XGBoost, GeoPandas, and ReportLab packages",
+            "files": [
+              "backend/requirements.txt (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 5,
+        "member": "member1",
+        "branch": "chore/backend-requirements-and-manage-part2-005",
+        "title": "feat(backend): add Django manage.py entry point",
+        "commits": [
+          {
+            "message": "feat(backend): add Django manage.py entry point",
+            "files": [
+              "backend/manage.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 9,
+        "member": "member1",
+        "branch": "feat/005-django-core-settings-base-009",
+        "title": "feat(config): add core Django settings and MySQL/SQLite database config",
+        "commits": [
+          {
+            "message": "feat(config): initialize Django settings with MySQL 8.0 and SQLite fallback",
+            "files": [
+              "backend/config/__init__.py (full)",
+              "backend/config/settings.py (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 10,
+        "member": "member1",
+        "branch": "feat/006-django-jwt-cors-celery-settings-010",
+        "title": "feat(config): configure JWT, DRF throttling, CORS, and Celery",
+        "commits": [
+          {
+            "message": "feat(config): configure SimpleJWT, DRF exception handling, and Celery settings",
+            "files": [
+              "backend/config/settings.py (slice:0.55:1.0)"
+            ]
+          },
+          {
+            "message": "feat(config): add WSGI, ASGI, and Celery app entrypoints",
+            "files": [
+              "backend/config/wsgi.py (full)",
+              "backend/config/asgi.py (full)",
+              "backend/config/celery.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 12,
+        "member": "member1",
+        "branch": "feat/core-pagination-and-exceptions-part1-012",
+        "title": "feat(core): initialize apps package and standard DRF pagination",
+        "commits": [
+          {
+            "message": "feat(core): initialize apps package and standard DRF pagination",
+            "files": [
+              "backend/apps/__init__.py (full)",
+              "backend/apps/core/__init__.py (full)",
+              "backend/apps/core/pagination.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 13,
+        "member": "member1",
+        "branch": "feat/core-pagination-and-exceptions-part2-013",
+        "title": "feat(core): add centralized DRF custom exception handler",
+        "commits": [
+          {
+            "message": "feat(core): add centralized DRF custom exception handler",
+            "files": [
+              "backend/apps/core/exceptions.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 14,
+        "member": "member1",
+        "branch": "feat/009-rbac-permission-classes-014",
+        "title": "feat(rbac): implement module and action-level DRF permission guards",
+        "commits": [
+          {
+            "message": "feat(rbac): implement HasPlatformPermission, IsSuperAdmin, and role helpers",
+            "files": [
+              "backend/apps/core/permissions.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 18,
+        "member": "member1",
+        "branch": "feat/013-accounts-rbac-models-018",
+        "title": "feat(accounts): create Role, Permission, and RolePermission models",
+        "commits": [
+          {
+            "message": "feat(accounts): define RBAC Role, Permission, and RolePermission schema",
+            "files": [
+              "backend/apps/accounts/__init__.py (full)",
+              "backend/apps/accounts/models.py (slice:0:0.45)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 19,
+        "member": "member1",
+        "branch": "feat/014-accounts-user-and-reset-models-019",
+        "title": "feat(accounts): add custom User, RoleAssignment, ResetToken, and Notification models",
+        "commits": [
+          {
+            "message": "feat(accounts): extend AbstractUser with role, zone, and notification models",
+            "files": [
+              "backend/apps/accounts/models.py (slice:0.45:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 20,
+        "member": "member1",
+        "branch": "feat/accounts-rbac-seed-catalog-part1-020",
+        "title": "feat(rbac): add RBAC permissions catalog and 6-role synchronization utility",
+        "commits": [
+          {
+            "message": "feat(rbac): add RBAC permissions catalog and 6-role synchronization utility",
+            "files": [
+              "backend/apps/accounts/rbac_seed.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 21,
+        "member": "member1",
+        "branch": "feat/accounts-rbac-seed-catalog-part2-021",
+        "title": "chore(accounts): add initial accounts database migration",
+        "commits": [
+          {
+            "message": "chore(accounts): add initial accounts database migration",
+            "files": [
+              "backend/apps/accounts/migrations/__init__.py (full)",
+              "backend/apps/accounts/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 22,
+        "member": "member1",
+        "branch": "feat/audit-models-and-service-part1-022",
+        "title": "feat(audit): add audit log, system settings, and API config models",
+        "commits": [
+          {
+            "message": "feat(audit): add audit log, system settings, and API config models",
+            "files": [
+              "backend/apps/audit/__init__.py (full)",
+              "backend/apps/audit/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 23,
+        "member": "member1",
+        "branch": "feat/audit-models-and-service-part2-023",
+        "title": "feat(audit): add log_audit_event helper and initial migration",
+        "commits": [
+          {
+            "message": "feat(audit): add log_audit_event helper and initial migration",
+            "files": [
+              "backend/apps/audit/services.py (full)",
+              "backend/apps/audit/migrations/__init__.py (full)",
+              "backend/apps/audit/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 24,
+        "member": "member1",
+        "branch": "feat/017-accounts-serializers-024",
+        "title": "feat(accounts): add login, public registration, and admin user serializers",
+        "commits": [
+          {
+            "message": "feat(accounts): implement RBAC role, user summary, and auth serializers",
+            "files": [
+              "backend/apps/accounts/serializers.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 25,
+        "member": "member1",
+        "branch": "feat/018-accounts-auth-endpoints-025",
+        "title": "feat(accounts): implement JWT login, public register, logout, and password reset",
+        "commits": [
+          {
+            "message": "feat(accounts): add LoginView, RegisterView, LogoutView, and PasswordReset views",
+            "files": [
+              "backend/apps/accounts/views.py (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 26,
+        "member": "member1",
+        "branch": "feat/019-accounts-user-role-admin-views-026",
+        "title": "feat(accounts): add Super Admin user, role, and notification management APIs",
+        "commits": [
+          {
+            "message": "feat(accounts): add UserManagementViewSet, RoleManagementViewSet, and notifications",
+            "files": [
+              "backend/apps/accounts/views.py (slice:0.55:1.0)"
+            ]
+          },
+          {
+            "message": "feat(accounts): wire authentication and RBAC URL routes",
+            "files": [
+              "backend/apps/accounts/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 27,
+        "member": "member1",
+        "branch": "feat/audit-admin-endpoints-part1-027",
+        "title": "feat(audit): add AuditLog, SystemSetting, and APIConfiguration serializers",
+        "commits": [
+          {
+            "message": "feat(audit): add AuditLog, SystemSetting, and APIConfiguration serializers",
+            "files": [
+              "backend/apps/audit/serializers.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 28,
+        "member": "member1",
+        "branch": "feat/audit-admin-endpoints-part2-028",
+        "title": "feat(audit): add AuditLogViewSet, SystemHealthView, and audit URLs",
+        "commits": [
+          {
+            "message": "feat(audit): add AuditLogViewSet, SystemHealthView, and audit URLs",
+            "files": [
+              "backend/apps/audit/views.py (full)",
+              "backend/apps/audit/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 75,
+        "member": "member1",
+        "branch": "feat/alerts-and-incidents-models-part1-075",
+        "title": "feat(alerts): define alert, incident workflow, and officer assignment models",
+        "commits": [
+          {
+            "message": "feat(alerts): define alert, incident workflow, and officer assignment models",
+            "files": [
+              "backend/apps/alerts/__init__.py (full)",
+              "backend/apps/alerts/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 76,
+        "member": "member1",
+        "branch": "feat/alerts-and-incidents-models-part2-076",
+        "title": "chore(alerts): add initial alerts database migration",
+        "commits": [
+          {
+            "message": "chore(alerts): add initial alerts database migration",
+            "files": [
+              "backend/apps/alerts/migrations/__init__.py (full)",
+              "backend/apps/alerts/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 77,
+        "member": "member1",
+        "branch": "feat/alerts-and-incidents-api-part1-077",
+        "title": "feat(alerts): add TrafficAlert and Incident serializers",
+        "commits": [
+          {
+            "message": "feat(alerts): add TrafficAlert and Incident serializers",
+            "files": [
+              "backend/apps/alerts/serializers.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 78,
+        "member": "member1",
+        "branch": "feat/alerts-and-incidents-api-part2-078",
+        "title": "feat(alerts): implement TrafficAlertViewSet and IncidentViewSet with notifications",
+        "commits": [
+          {
+            "message": "feat(alerts): implement TrafficAlertViewSet and IncidentViewSet with notifications",
+            "files": [
+              "backend/apps/alerts/views.py (full)",
+              "backend/apps/alerts/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 79,
+        "member": "member1",
+        "branch": "feat/reports-models-and-migrations-part1-079",
+        "title": "feat(reports): add Report model supporting PDF, CSV, and Excel exports",
+        "commits": [
+          {
+            "message": "feat(reports): add Report model supporting PDF, CSV, and Excel exports",
+            "files": [
+              "backend/apps/reports/__init__.py (full)",
+              "backend/apps/reports/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 80,
+        "member": "member1",
+        "branch": "feat/reports-models-and-migrations-part2-080",
+        "title": "chore(reports): add initial reports database migration",
+        "commits": [
+          {
+            "message": "chore(reports): add initial reports database migration",
+            "files": [
+              "backend/apps/reports/migrations/__init__.py (full)",
+              "backend/apps/reports/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 81,
+        "member": "member1",
+        "branch": "feat/059-report-dataset-aggregators-081",
+        "title": "feat(reports): build traffic, accident, hotspot, and ML performance report aggregators",
+        "commits": [
+          {
+            "message": "feat(reports): implement build_report_dataset queries across all 7 report types",
+            "files": [
+              "backend/apps/reports/generator.py (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 82,
+        "member": "member1",
+        "branch": "feat/060-pdf-csv-xlsx-exporters-082",
+        "title": "feat(reports): implement ReportLab PDF, OpenPyXL Excel, and CSV file generators",
+        "commits": [
+          {
+            "message": "feat(reports): add styled PDF, XLSX, and CSV file exporters",
+            "files": [
+              "backend/apps/reports/generator.py (slice:0.55:1.0)"
+            ]
+          },
+          {
+            "message": "feat(reports): add ReportViewSet with FileResponse download action",
+            "files": [
+              "backend/apps/reports/serializers.py (full)",
+              "backend/apps/reports/views.py (full)",
+              "backend/apps/reports/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 83,
+        "member": "member1",
+        "branch": "feat/dashboard-overview-api-part1-083",
+        "title": "feat(core): add DashboardOverviewView aggregating KPIs, trends, and alerts",
+        "commits": [
+          {
+            "message": "feat(core): add DashboardOverviewView aggregating KPIs, trends, and alerts",
+            "files": [
+              "backend/apps/core/views.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 84,
+        "member": "member1",
+        "branch": "feat/dashboard-overview-api-part2-084",
+        "title": "feat(core): wire core health and dashboard URLs",
+        "commits": [
+          {
+            "message": "feat(core): wire core health and dashboard URLs",
+            "files": [
+              "backend/apps/core/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 85,
+        "member": "member1",
+        "branch": "feat/062-root-url-router-085",
+        "title": "feat(config): mount all 12 modular platform app routes in root URLConf",
+        "commits": [
+          {
+            "message": "feat(config): register auth, audit, geo, traffic, accidents, ml, routing, and reports URLs",
+            "files": [
+              "backend/config/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 111,
+        "member": "member1",
+        "branch": "test/088-pytest-config-and-rbac-tests-111",
+        "title": "test(rbac): configure pytest and add public registration + RBAC denial tests",
+        "commits": [
+          {
+            "message": "test(rbac): add pytest.ini and test_public_registration_and_rbac_enforcement",
+            "files": [
+              "backend/pytest.ini (full)",
+              "backend/tests/__init__.py (full)",
+              "backend/tests/test_platform.py (slice:0:0.35)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 112,
+        "member": "member1",
+        "branch": "test/089-ml-governance-and-search-tests-112",
+        "title": "test(ml): add Data Scientist vs Super Admin ML approval and search/routing tests",
+        "commits": [
+          {
+            "message": "test(ml): add ML governance, DBSCAN clustering, search, and routing integration tests",
+            "files": [
+              "backend/tests/test_platform.py (slice:0.35:0.70)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 114,
+        "member": "member1",
+        "branch": "docs/091-readme-architecture-and-rbac-114",
+        "title": "docs: document platform architecture, tech stack, and 6-tier RBAC matrix",
+        "commits": [
+          {
+            "message": "docs: add architecture overview and RBAC role comparison table",
+            "files": [
+              "README.md (slice:0:0.35)"
+            ]
+          }
+        ]
+      }
+    ],
+    "member2": [
+      {
+        "pr_number": 36,
+        "member": "member2",
+        "branch": "feat/026-geospatial-city-location-models-036",
+        "title": "feat(geo): add City and Location models for Vijayawada and AP expansion",
+        "commits": [
+          {
+            "message": "feat(geo): create City and Location spatial models",
+            "files": [
+              "backend/apps/geospatial/__init__.py (full)",
+              "backend/apps/geospatial/models.py (slice:0:0.50)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 37,
+        "member": "member2",
+        "branch": "feat/027-geospatial-segment-weather-models-037",
+        "title": "feat(geo): add RoadSegment and WeatherObservation models with provenance metadata",
+        "commits": [
+          {
+            "message": "feat(geo): add RoadSegment geometry and WeatherObservation models",
+            "files": [
+              "backend/apps/geospatial/models.py (slice:0.50:1.0)"
+            ]
+          },
+          {
+            "message": "chore(geo): add initial geospatial database migration",
+            "files": [
+              "backend/apps/geospatial/migrations/__init__.py (full)",
+              "backend/apps/geospatial/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 38,
+        "member": "member2",
+        "branch": "feat/028-geospatial-serializers-and-crud-038",
+        "title": "feat(geo): add City, Location, RoadSegment, and Weather REST endpoints",
+        "commits": [
+          {
+            "message": "feat(geo): add geospatial model serializers",
+            "files": [
+              "backend/apps/geospatial/serializers.py (full)"
+            ]
+          },
+          {
+            "message": "feat(geo): add City, Location, and RoadSegment ViewSets",
+            "files": [
+              "backend/apps/geospatial/views.py (slice:0:0.35)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 39,
+        "member": "member2",
+        "branch": "feat/029-geospatial-map-layers-api-039",
+        "title": "feat(geo): implement unified MapLayersView for multi-layer Leaflet rendering",
+        "commits": [
+          {
+            "message": "feat(geo): implement MapLayersView aggregating congestion, hotspots, and incidents",
+            "files": [
+              "backend/apps/geospatial/views.py (slice:0.35:1.0)"
+            ]
+          },
+          {
+            "message": "feat(geo): register geospatial URL endpoints",
+            "files": [
+              "backend/apps/geospatial/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 40,
+        "member": "member2",
+        "branch": "feat/traffic-observation-model-part1-040",
+        "title": "feat(traffic): add TrafficObservation model and indexes",
+        "commits": [
+          {
+            "message": "feat(traffic): add TrafficObservation model and indexes",
+            "files": [
+              "backend/apps/traffic/__init__.py (full)",
+              "backend/apps/traffic/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 41,
+        "member": "member2",
+        "branch": "feat/traffic-observation-model-part2-041",
+        "title": "chore(traffic): add initial traffic database migration",
+        "commits": [
+          {
+            "message": "chore(traffic): add initial traffic database migration",
+            "files": [
+              "backend/apps/traffic/migrations/__init__.py (full)",
+              "backend/apps/traffic/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 42,
+        "member": "member2",
+        "branch": "feat/031-traffic-autocomplete-api-042",
+        "title": "feat(traffic): add TrafficObservation serializer and location autocomplete endpoint",
+        "commits": [
+          {
+            "message": "feat(traffic): add TrafficObservationSerializer",
+            "files": [
+              "backend/apps/traffic/serializers.py (full)"
+            ]
+          },
+          {
+            "message": "feat(traffic): add TrafficObservationViewSet and TrafficAutocompleteView",
+            "files": [
+              "backend/apps/traffic/views.py (slice:0:0.38)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 43,
+        "member": "member2",
+        "branch": "feat/032-traffic-intelligence-search-api-043",
+        "title": "feat(traffic): implement Ahrefs-inspired corridor and coordinate search engine",
+        "commits": [
+          {
+            "message": "feat(traffic): add corridor, junction, and lat/lng search with trends and risk",
+            "files": [
+              "backend/apps/traffic/views.py (slice:0.38:1.0)"
+            ]
+          },
+          {
+            "message": "feat(traffic): wire traffic search and autocomplete URLs",
+            "files": [
+              "backend/apps/traffic/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 49,
+        "member": "member2",
+        "branch": "feat/accident-and-hotspot-models-part1-049",
+        "title": "feat(accidents): define AccidentRecord and AccidentHotspot schema",
+        "commits": [
+          {
+            "message": "feat(accidents): define AccidentRecord and AccidentHotspot schema",
+            "files": [
+              "backend/apps/accidents/__init__.py (full)",
+              "backend/apps/accidents/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 50,
+        "member": "member2",
+        "branch": "feat/accident-and-hotspot-models-part2-050",
+        "title": "chore(accidents): add initial accidents database migration",
+        "commits": [
+          {
+            "message": "chore(accidents): add initial accidents database migration",
+            "files": [
+              "backend/apps/accidents/migrations/__init__.py (full)",
+              "backend/apps/accidents/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 51,
+        "member": "member2",
+        "branch": "feat/039-dbscan-kmeans-geopandas-clustering-051",
+        "title": "feat(accidents): implement DBSCAN and K-Means geospatial clustering with GeoPandas",
+        "commits": [
+          {
+            "message": "feat(accidents): implement Haversine DBSCAN, K-Means, and Shapely convex hulls",
+            "files": [
+              "backend/apps/accidents/clustering.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 52,
+        "member": "member2",
+        "branch": "feat/accidents-rbac-serializers-and-views-part1-052",
+        "title": "feat(accidents): add public summary vs. detailed analyst accident serializers",
+        "commits": [
+          {
+            "message": "feat(accidents): add public summary vs. detailed analyst accident serializers",
+            "files": [
+              "backend/apps/accidents/serializers.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 53,
+        "member": "member2",
+        "branch": "feat/accidents-rbac-serializers-and-views-part2-053",
+        "title": "feat(accidents): implement AccidentRecord, Hotspot clustering, and Analytics endpoints",
+        "commits": [
+          {
+            "message": "feat(accidents): implement AccidentRecord, Hotspot clustering, and Analytics endpoints",
+            "files": [
+              "backend/apps/accidents/views.py (full)",
+              "backend/apps/accidents/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 54,
+        "member": "member2",
+        "branch": "feat/datasets-models-and-migrations-part1-054",
+        "title": "feat(datasets): define Dataset and DatasetVersion metadata models",
+        "commits": [
+          {
+            "message": "feat(datasets): define Dataset and DatasetVersion metadata models",
+            "files": [
+              "backend/apps/datasets/__init__.py (full)",
+              "backend/apps/datasets/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 55,
+        "member": "member2",
+        "branch": "feat/datasets-models-and-migrations-part2-055",
+        "title": "chore(datasets): add initial datasets database migration",
+        "commits": [
+          {
+            "message": "chore(datasets): add initial datasets database migration",
+            "files": [
+              "backend/apps/datasets/migrations/__init__.py (full)",
+              "backend/apps/datasets/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 56,
+        "member": "member2",
+        "branch": "feat/042-dataset-quality-profiler-056",
+        "title": "feat(datasets): implement CSV/Excel schema validation and missing/duplicate profiler",
+        "commits": [
+          {
+            "message": "feat(datasets): add load_dataframe and analyze_dataframe quality scoring",
+            "files": [
+              "backend/apps/datasets/processor.py (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 57,
+        "member": "member2",
+        "branch": "feat/043-dataset-cleaner-and-transformer-057",
+        "title": "feat(datasets): implement duplicate removal, median/mode imputation, and time extraction",
+        "commits": [
+          {
+            "message": "feat(datasets): add clean_and_transform_dataframe feature pipeline",
+            "files": [
+              "backend/apps/datasets/processor.py (slice:0.55:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 58,
+        "member": "member2",
+        "branch": "feat/dataset-management-api-part1-058",
+        "title": "feat(datasets): add Dataset and DatasetVersion serializers",
+        "commits": [
+          {
+            "message": "feat(datasets): add Dataset and DatasetVersion serializers",
+            "files": [
+              "backend/apps/datasets/serializers.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 59,
+        "member": "member2",
+        "branch": "feat/dataset-management-api-part2-059",
+        "title": "feat(datasets): implement DatasetViewSet upload, versions, and clean actions",
+        "commits": [
+          {
+            "message": "feat(datasets): implement DatasetViewSet upload, versions, and clean actions",
+            "files": [
+              "backend/apps/datasets/views.py (full)",
+              "backend/apps/datasets/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 60,
+        "member": "member2",
+        "branch": "feat/ml-governance-models-part1-060",
+        "title": "feat(ml): define ML model registry, approval workflow, and prediction log models",
+        "commits": [
+          {
+            "message": "feat(ml): define ML model registry, approval workflow, and prediction log models",
+            "files": [
+              "backend/apps/ml_models/__init__.py (full)",
+              "backend/apps/ml_models/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 61,
+        "member": "member2",
+        "branch": "feat/ml-governance-models-part2-061",
+        "title": "chore(ml): add initial ml_models database migration",
+        "commits": [
+          {
+            "message": "chore(ml): add initial ml_models database migration",
+            "files": [
+              "backend/apps/ml_models/migrations/__init__.py (full)",
+              "backend/apps/ml_models/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 62,
+        "member": "member2",
+        "branch": "feat/046-ml-congestion-regression-pipeline-062",
+        "title": "feat(ml): implement chronological Random Forest & XGBoost congestion regressors",
+        "commits": [
+          {
+            "message": "feat(ml): add congestion regression pipeline with chronological 80/20 split",
+            "files": [
+              "backend/apps/ml_models/pipeline.py (slice:0:0.34)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 63,
+        "member": "member2",
+        "branch": "feat/047-ml-accident-risk-classifier-pipeline-063",
+        "title": "feat(ml): implement Logistic Regression, RF, and XGBoost accident risk classifiers",
+        "commits": [
+          {
+            "message": "feat(ml): add accident risk classification training with ROC-AUC and confusion matrix",
+            "files": [
+              "backend/apps/ml_models/pipeline.py (slice:0.34:0.65)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 64,
+        "member": "member2",
+        "branch": "feat/048-ml-peak-forecast-and-inference-064",
+        "title": "feat(ml): add Statsmodels Holt-Winters forecaster and live inference helpers",
+        "commits": [
+          {
+            "message": "feat(ml): add seasonal peak traffic forecasting and model-availability inference guards",
+            "files": [
+              "backend/apps/ml_models/pipeline.py (slice:0.65:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 65,
+        "member": "member2",
+        "branch": "feat/ml-management-governance-api-part1-065",
+        "title": "feat(ml): add MLModel, ModelVersion, and PredictionLog serializers",
+        "commits": [
+          {
+            "message": "feat(ml): add MLModel, ModelVersion, and PredictionLog serializers",
+            "files": [
+              "backend/apps/ml_models/serializers.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 66,
+        "member": "member2",
+        "branch": "feat/ml-management-governance-api-part2-066",
+        "title": "feat(ml): enforce Super Admin model approval/activation in ML API views",
+        "commits": [
+          {
+            "message": "feat(ml): enforce Super Admin model approval/activation in ML API views",
+            "files": [
+              "backend/apps/ml_models/views.py (full)",
+              "backend/apps/ml_models/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 67,
+        "member": "member2",
+        "branch": "feat/predictions-models-and-migrations-part1-067",
+        "title": "feat(predictions): add prediction persistence models",
+        "commits": [
+          {
+            "message": "feat(predictions): add prediction persistence models",
+            "files": [
+              "backend/apps/predictions/__init__.py (full)",
+              "backend/apps/predictions/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 68,
+        "member": "member2",
+        "branch": "feat/predictions-models-and-migrations-part2-068",
+        "title": "chore(predictions): add initial predictions database migration",
+        "commits": [
+          {
+            "message": "chore(predictions): add initial predictions database migration",
+            "files": [
+              "backend/apps/predictions/migrations/__init__.py (full)",
+              "backend/apps/predictions/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 69,
+        "member": "member2",
+        "branch": "feat/051-congestion-and-risk-predict-apis-069",
+        "title": "feat(predictions): implement CongestionPredictView and AccidentRiskPredictView",
+        "commits": [
+          {
+            "message": "feat(predictions): add inference endpoints with 24h curve and corridor risk ranking",
+            "files": [
+              "backend/apps/predictions/views.py (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 70,
+        "member": "member2",
+        "branch": "feat/052-peak-forecast-api-070",
+        "title": "feat(predictions): implement PeakForecastView with 95% confidence intervals",
+        "commits": [
+          {
+            "message": "feat(predictions): add hourly, daily, weekly forecast and weekday/weekend comparison",
+            "files": [
+              "backend/apps/predictions/views.py (slice:0.55:1.0)"
+            ]
+          },
+          {
+            "message": "feat(predictions): wire prediction and forecasting URL routes",
+            "files": [
+              "backend/apps/predictions/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 71,
+        "member": "member2",
+        "branch": "feat/routing-models-and-migrations-part1-071",
+        "title": "feat(routing): add RouteRecommendation model",
+        "commits": [
+          {
+            "message": "feat(routing): add RouteRecommendation model",
+            "files": [
+              "backend/apps/routing/__init__.py (full)",
+              "backend/apps/routing/models.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 72,
+        "member": "member2",
+        "branch": "feat/routing-models-and-migrations-part2-072",
+        "title": "chore(routing): add initial routing database migration",
+        "commits": [
+          {
+            "message": "chore(routing): add initial routing database migration",
+            "files": [
+              "backend/apps/routing/migrations/__init__.py (full)",
+              "backend/apps/routing/migrations/0001_initial.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 73,
+        "member": "member2",
+        "branch": "feat/054-dijkstra-osm-routing-engine-073",
+        "title": "feat(routing): implement OpenStreetMap graph Dijkstra shortest-path engine",
+        "commits": [
+          {
+            "message": "feat(routing): add multi-criteria edge weighting and Dijkstra pathfinder",
+            "files": [
+              "backend/apps/routing/engine.py (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 74,
+        "member": "member2",
+        "branch": "feat/055-alternative-routes-and-api-074",
+        "title": "feat(routing): add penalty-diversified alternative routes and recommendation API",
+        "commits": [
+          {
+            "message": "feat(routing): compute primary + alternative routes avoiding active closures",
+            "files": [
+              "backend/apps/routing/engine.py (slice:0.55:1.0)"
+            ]
+          },
+          {
+            "message": "feat(routing): add RecommendRouteView and routing URLs",
+            "files": [
+              "backend/apps/routing/views.py (full)",
+              "backend/apps/routing/urls.py (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 86,
+        "member": "member2",
+        "branch": "feat/063-seed-rbac-users-and-cities-086",
+        "title": "feat(seed): seed 6 RBAC roles, demo accounts, and Vijayawada + AP cities",
+        "commits": [
+          {
+            "message": "feat(seed): initialize seed_platform command with RBAC users and AP cities",
+            "files": [
+              "backend/apps/core/management/__init__.py (full)",
+              "backend/apps/core/management/commands/__init__.py (full)",
+              "backend/apps/core/management/commands/seed_platform.py (slice:0:0.32)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 87,
+        "member": "member2",
+        "branch": "feat/064-seed-vijayawada-osm-network-087",
+        "title": "feat(seed): seed 14 Vijayawada hubs and 18 interconnected OSM road segments",
+        "commits": [
+          {
+            "message": "feat(seed): add Vijayawada locations and 18-corridor OpenStreetMap topology",
+            "files": [
+              "backend/apps/core/management/commands/seed_platform.py (slice:0.32:0.62)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 88,
+        "member": "member2",
+        "branch": "feat/065-seed-demo-datasets-and-models-088",
+        "title": "feat(seed): generate demonstration traffic/accident datasets and train initial ML models",
+        "commits": [
+          {
+            "message": "feat(seed): populate calibrated demo data, run DBSCAN, and train initial models",
+            "files": [
+              "backend/apps/core/management/commands/seed_platform.py (slice:0.62:1.0)"
+            ]
+          },
+          {
+            "message": "chore(ml): track ml_artifacts directory placeholder",
+            "files": [
+              "backend/ml_artifacts/.gitkeep (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 113,
+        "member": "member2",
+        "branch": "test/090-incidents-datasets-reports-tests-113",
+        "title": "test(e2e): add incident workflow, CSV cleaning, PDF/CSV/XLSX, and audit tests",
+        "commits": [
+          {
+            "message": "test(e2e): complete end-to-end integration test coverage",
+            "files": [
+              "backend/tests/test_platform.py (slice:0.70:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 115,
+        "member": "member2",
+        "branch": "docs/092-readme-provenance-and-setup-115",
+        "title": "docs: add data provenance policy, MySQL setup, and ML seeding instructions",
+        "commits": [
+          {
+            "message": "docs: add provenance labeling, MySQL 8.0 DDL, and seeding guide",
+            "files": [
+              "README.md (slice:0.35:0.72)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 117,
+        "member": "member2",
+        "branch": "docs/094-api-and-ml-methodology-guide-117",
+        "title": "docs: add granular RBAC permission matrix and ML anti-leakage documentation",
+        "commits": [
+          {
+            "message": "docs: add docs/API_AND_RBAC_GUIDE.md covering RBAC, ML splits, and routing",
+            "files": [
+              "docs/API_AND_RBAC_GUIDE.md (full)"
+            ]
+          }
+        ]
+      }
+    ],
+    "member3": [
+      {
+        "pr_number": 3,
+        "member": "member3",
+        "branch": "chore/002-frontend-package-manifest-003",
+        "title": "chore(frontend): initialize Vite React TypeScript package manifest",
+        "commits": [
+          {
+            "message": "chore(frontend): configure React 18, Leaflet, Recharts, and Tailwind dependencies",
+            "files": [
+              "frontend/package.json (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 6,
+        "member": "member3",
+        "branch": "chore/vite-tsconfig-and-html-part1-006",
+        "title": "chore(frontend): configure Vite dev proxy to Django API",
+        "commits": [
+          {
+            "message": "chore(frontend): configure Vite dev proxy to Django API",
+            "files": [
+              "frontend/vite.config.ts (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 7,
+        "member": "member3",
+        "branch": "chore/vite-tsconfig-and-html-part2-007",
+        "title": "chore(frontend): configure TypeScript compiler options and Vite env types",
+        "commits": [
+          {
+            "message": "chore(frontend): configure TypeScript compiler options and Vite env types",
+            "files": [
+              "frontend/tsconfig.json (full)",
+              "frontend/src/vite-env.d.ts (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 8,
+        "member": "member3",
+        "branch": "chore/vite-tsconfig-and-html-part3-008",
+        "title": "feat(frontend): add index.html with Inter and JetBrains Mono fonts",
+        "commits": [
+          {
+            "message": "feat(frontend): add index.html with Inter and JetBrains Mono fonts",
+            "files": [
+              "frontend/index.html (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 11,
+        "member": "member3",
+        "branch": "style/007-tailwind-saas-theme-011",
+        "title": "style(ui): implement warm-grey and teal SaaS design tokens",
+        "commits": [
+          {
+            "message": "style(ui): add Tailwind v4, Leaflet CSS, and saas-card utility classes",
+            "files": [
+              "frontend/src/index.css (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 15,
+        "member": "member3",
+        "branch": "feat/010-frontend-types-core-015",
+        "title": "feat(types): define User, RoleSlug, and City TypeScript interfaces",
+        "commits": [
+          {
+            "message": "feat(types): add core RBAC and city geospatial TypeScript interfaces",
+            "files": [
+              "frontend/src/types/index.ts (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 16,
+        "member": "member3",
+        "branch": "feat/011-frontend-types-domain-016",
+        "title": "feat(types): define RoadSegment, Hotspot, and Incident TypeScript models",
+        "commits": [
+          {
+            "message": "feat(types): add RoadSegment, MapSegmentFeature, Hotspot, and Incident types",
+            "files": [
+              "frontend/src/types/index.ts (slice:0.55:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 17,
+        "member": "member3",
+        "branch": "feat/012-axios-jwt-interceptor-017",
+        "title": "feat(api): configure Axios client with automatic JWT refresh retry",
+        "commits": [
+          {
+            "message": "feat(api): implement Axios bearer interceptor and API error extractor",
+            "files": [
+              "frontend/src/api/client.ts (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 29,
+        "member": "member3",
+        "branch": "feat/auth-and-toast-contexts-part1-029",
+        "title": "feat(frontend): implement AuthProvider with hasRole and hasPermission guards",
+        "commits": [
+          {
+            "message": "feat(frontend): implement AuthProvider with hasRole and hasPermission guards",
+            "files": [
+              "frontend/src/context/AuthContext.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 30,
+        "member": "member3",
+        "branch": "feat/auth-and-toast-contexts-part2-030",
+        "title": "feat(frontend): add ToastProvider for API feedback",
+        "commits": [
+          {
+            "message": "feat(frontend): add ToastProvider for API feedback",
+            "files": [
+              "frontend/src/context/ToastContext.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 31,
+        "member": "member3",
+        "branch": "feat/022-ui-primitives-and-badges-031",
+        "title": "feat(ui): create StatCard, StatusBadge, DataSourceBadge, and loading states",
+        "commits": [
+          {
+            "message": "feat(ui): add reusable SaaS stat cards, status badges, and provenance badges",
+            "files": [
+              "frontend/src/components/common/UIPrimitives.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 32,
+        "member": "member3",
+        "branch": "feat/023-auth-login-page-032",
+        "title": "feat(auth-ui): build JWT login page with demo role quick-login buttons",
+        "commits": [
+          {
+            "message": "feat(auth-ui): implement LoginPage with react-hook-form validation",
+            "files": [
+              "frontend/src/pages/auth/LoginPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 33,
+        "member": "member3",
+        "branch": "feat/auth-register-and-recovery-part1-033",
+        "title": "feat(auth-ui): add RegisterPage for public citizen accounts",
+        "commits": [
+          {
+            "message": "feat(auth-ui): add RegisterPage for public citizen accounts",
+            "files": [
+              "frontend/src/pages/auth/RegisterPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 34,
+        "member": "member3",
+        "branch": "feat/auth-register-and-recovery-part2-034",
+        "title": "feat(auth-ui): add ForgotPasswordPage with token generation and reset",
+        "commits": [
+          {
+            "message": "feat(auth-ui): add ForgotPasswordPage with token generation and reset",
+            "files": [
+              "frontend/src/pages/auth/ForgotPasswordPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 35,
+        "member": "member3",
+        "branch": "feat/025-user-profile-page-035",
+        "title": "feat(auth-ui): add user profile editor, RBAC permission list, and notifications",
+        "commits": [
+          {
+            "message": "feat(auth-ui): implement ProfilePage with notifications and permission badges",
+            "files": [
+              "frontend/src/pages/auth/ProfilePage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 44,
+        "member": "member3",
+        "branch": "feat/033-leaflet-vijayawada-map-base-044",
+        "title": "feat(map): build interactive OpenStreetMap VijayawadaMap component",
+        "commits": [
+          {
+            "message": "feat(map): add MapRecenter, color scales, and segment congestion polylines",
+            "files": [
+              "frontend/src/components/maps/VijayawadaMap.tsx (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 45,
+        "member": "member3",
+        "branch": "feat/034-leaflet-map-hotspots-and-routes-045",
+        "title": "feat(map): add accident hotspot circles, incident markers, and route overlays",
+        "commits": [
+          {
+            "message": "feat(map): render DBSCAN hotspot clusters, active incidents, and route polylines",
+            "files": [
+              "frontend/src/components/maps/VijayawadaMap.tsx (slice:0.55:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 46,
+        "member": "member3",
+        "branch": "feat/035-app-shell-navigation-046",
+        "title": "feat(layout): implement role-filtered AppShell sidebar and top bar",
+        "commits": [
+          {
+            "message": "feat(layout): build responsive AppShell with RBAC-gated navigation items",
+            "files": [
+              "frontend/src/components/layout/AppShell.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 47,
+        "member": "member3",
+        "branch": "feat/036-landing-page-hero-checker-047",
+        "title": "feat(landing): build Ahrefs Traffic Checker-inspired hero and live corridor preview",
+        "commits": [
+          {
+            "message": "feat(landing): implement LandingPage header, hero search bar, and quick corridor pills",
+            "files": [
+              "frontend/src/pages/LandingPage.tsx (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 48,
+        "member": "member3",
+        "branch": "feat/037-landing-page-capabilities-rbac-048",
+        "title": "feat(landing): add ML capabilities grid and 6-tier RBAC overview on landing page",
+        "commits": [
+          {
+            "message": "feat(landing): complete live traffic snapshot card and RBAC architecture showcase",
+            "files": [
+              "frontend/src/pages/LandingPage.tsx (slice:0.55:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 89,
+        "member": "member3",
+        "branch": "feat/066-main-dashboard-kpis-and-filters-089",
+        "title": "feat(dashboard): add role-specific header, city/segment/date filters, and KPI grid",
+        "commits": [
+          {
+            "message": "feat(dashboard): implement MainIntelligenceDashboard state, filters, and role banners",
+            "files": [
+              "frontend/src/pages/dashboards/MainIntelligenceDashboard.tsx (slice:0:0.52)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 90,
+        "member": "member3",
+        "branch": "feat/067-main-dashboard-charts-and-map-090",
+        "title": "feat(dashboard): integrate Recharts analytics, VijayawadaMap, alerts, and incidents table",
+        "commits": [
+          {
+            "message": "feat(dashboard): render congestion trend, hourly bars, risk pie, and live map",
+            "files": [
+              "frontend/src/pages/dashboards/MainIntelligenceDashboard.tsx (slice:0.52:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 91,
+        "member": "member3",
+        "branch": "feat/068-traffic-search-bar-and-kpis-091",
+        "title": "feat(search-ui): build TrafficIntelligenceSearch bar, autocomplete, and history",
+        "commits": [
+          {
+            "message": "feat(search-ui): implement search bar, autocomplete dropdown, and KPI summary cards",
+            "files": [
+              "frontend/src/pages/modules/TrafficSearchPage.tsx (slice:0:0.52)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 92,
+        "member": "member3",
+        "branch": "feat/069-traffic-search-charts-and-map-092",
+        "title": "feat(search-ui): render search historical trends, corridor map, hotspots, and accidents",
+        "commits": [
+          {
+            "message": "feat(search-ui): complete TrafficSearchPage charts, map context, and accident table",
+            "files": [
+              "frontend/src/pages/modules/TrafficSearchPage.tsx (slice:0.52:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 93,
+        "member": "member3",
+        "branch": "feat/070-congestion-prediction-ui-093",
+        "title": "feat(ml-ui): build CongestionPredictionPage with scenario form and 24h curve",
+        "commits": [
+          {
+            "message": "feat(ml-ui): implement CongestionPredictionPage inference form and Recharts curve",
+            "files": [
+              "frontend/src/pages/modules/CongestionPredictionPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 94,
+        "member": "member3",
+        "branch": "feat/071-accident-risk-ui-094",
+        "title": "feat(safety-ui): build AccidentRiskPage with contributing factors and corridor ranking",
+        "commits": [
+          {
+            "message": "feat(safety-ui): implement AccidentRiskPage classification form and risk table",
+            "files": [
+              "frontend/src/pages/modules/AccidentRiskPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 95,
+        "member": "member3",
+        "branch": "feat/072-accident-hotspots-ui-filters-095",
+        "title": "feat(safety-ui): build AccidentHotspotsPage filters and DBSCAN/K-Means trigger",
+        "commits": [
+          {
+            "message": "feat(safety-ui): add hotspot algorithm selector, severity/date filters, and clustering action",
+            "files": [
+              "frontend/src/pages/modules/AccidentHotspotsPage.tsx (slice:0:0.52)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 96,
+        "member": "member3",
+        "branch": "feat/073-accident-hotspots-ui-map-table-096",
+        "title": "feat(safety-ui): render hotspot cluster map, severity chart, and cluster table",
+        "commits": [
+          {
+            "message": "feat(safety-ui): complete AccidentHotspotsPage map and cluster intelligence table",
+            "files": [
+              "frontend/src/pages/modules/AccidentHotspotsPage.tsx (slice:0.52:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 97,
+        "member": "member3",
+        "branch": "feat/074-peak-forecasting-ui-097",
+        "title": "feat(forecast-ui): build PeakForecastingPage with 95% CI chart and weekday comparison",
+        "commits": [
+          {
+            "message": "feat(forecast-ui): implement hourly/daily/weekly forecast controls and ComposedChart",
+            "files": [
+              "frontend/src/pages/modules/PeakForecastingPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 98,
+        "member": "member3",
+        "branch": "feat/075-route-recommendation-ui-098",
+        "title": "feat(routing-ui): build RouteRecommendationPage with multi-route map and disclaimers",
+        "commits": [
+          {
+            "message": "feat(routing-ui): implement RouteRecommendationPage form, map overlay, and route cards",
+            "files": [
+              "frontend/src/pages/modules/RouteRecommendationPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 99,
+        "member": "member3",
+        "branch": "feat/076-interactive-map-explorer-ui-099",
+        "title": "feat(map-ui): build full-screen InteractiveMapPage with layer toggles and filters",
+        "commits": [
+          {
+            "message": "feat(map-ui): implement InteractiveMapPage layer controls and segment inspector",
+            "files": [
+              "frontend/src/pages/modules/InteractiveMapPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 100,
+        "member": "member3",
+        "branch": "feat/077-dataset-upload-and-catalog-ui-100",
+        "title": "feat(datasets-ui): build DatasetManagementPage upload form and catalog sidebar",
+        "commits": [
+          {
+            "message": "feat(datasets-ui): add CSV/Excel upload form and registered dataset list",
+            "files": [
+              "frontend/src/pages/modules/DatasetManagementPage.tsx (slice:0:0.50)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 101,
+        "member": "member3",
+        "branch": "feat/078-dataset-cleaning-and-preview-ui-101",
+        "title": "feat(datasets-ui): add data quality diagnostics, cleaning pipeline UI, and preview table",
+        "commits": [
+          {
+            "message": "feat(datasets-ui): complete cleaning controls, preview table, and version history",
+            "files": [
+              "frontend/src/pages/modules/DatasetManagementPage.tsx (slice:0.50:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 102,
+        "member": "member3",
+        "branch": "feat/079-ml-lab-training-and-table-ui-102",
+        "title": "feat(ml-ui): build MLManagementPage training launcher and model comparison table",
+        "commits": [
+          {
+            "message": "feat(ml-ui): implement model training form and chronological metrics comparison",
+            "files": [
+              "frontend/src/pages/modules/MLManagementPage.tsx (slice:0:0.52)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 103,
+        "member": "member3",
+        "branch": "feat/080-ml-lab-feature-importance-and-logs-103",
+        "title": "feat(ml-ui): add feature importance chart, confusion matrix, and prediction logs",
+        "commits": [
+          {
+            "message": "feat(ml-ui): complete MLManagementPage diagnostics and inference log table",
+            "files": [
+              "frontend/src/pages/modules/MLManagementPage.tsx (slice:0.52:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 104,
+        "member": "member3",
+        "branch": "feat/081-alerts-and-incident-report-ui-104",
+        "title": "feat(alerts-ui): build AlertsIncidentsPage active alerts and citizen incident form",
+        "commits": [
+          {
+            "message": "feat(alerts-ui): add TrafficAlert cards and incident submission form",
+            "files": [
+              "frontend/src/pages/modules/AlertsIncidentsPage.tsx (slice:0:0.52)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 105,
+        "member": "member3",
+        "branch": "feat/082-incident-dispatch-and-notes-ui-105",
+        "title": "feat(alerts-ui): add officer assignment, status transitions, and operational notes UI",
+        "commits": [
+          {
+            "message": "feat(alerts-ui): complete operational incident update and officer dispatch panel",
+            "files": [
+              "frontend/src/pages/modules/AlertsIncidentsPage.tsx (slice:0.52:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 106,
+        "member": "member3",
+        "branch": "feat/083-reports-export-ui-106",
+        "title": "feat(reports-ui): build ReportsPage generator and PDF/CSV/Excel download handler",
+        "commits": [
+          {
+            "message": "feat(reports-ui): implement ReportsPage filter form and blob file downloader",
+            "files": [
+              "frontend/src/pages/modules/ReportsPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 107,
+        "member": "member3",
+        "branch": "feat/084-superadmin-users-roles-ui-107",
+        "title": "feat(admin-ui): build Super Admin user CRUD, role assignment, and RBAC matrix UI",
+        "commits": [
+          {
+            "message": "feat(admin-ui): implement UserRoleManagementPage user table and role creation",
+            "files": [
+              "frontend/src/pages/admin/UserRoleManagementPage.tsx (slice:0:0.55)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 108,
+        "member": "member3",
+        "branch": "feat/085-superadmin-city-expansion-ui-108",
+        "title": "feat(admin-ui): add city configuration and permission matrix cards to admin UI",
+        "commits": [
+          {
+            "message": "feat(admin-ui): add expansion city creation and RBAC permission overview",
+            "files": [
+              "frontend/src/pages/admin/UserRoleManagementPage.tsx (slice:0.55:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 109,
+        "member": "member3",
+        "branch": "feat/086-superadmin-audit-and-health-ui-109",
+        "title": "feat(admin-ui): build AuditLogsPage with system health, settings, and API configs",
+        "commits": [
+          {
+            "message": "feat(admin-ui): implement AuditLogsPage telemetry, API toggles, and audit trail",
+            "files": [
+              "frontend/src/pages/admin/AuditLogsPage.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 110,
+        "member": "member3",
+        "branch": "feat/087-app-router-rbac-guards-110",
+        "title": "feat(router): configure ProtectedRoute RBAC guards and full frontend routes",
+        "commits": [
+          {
+            "message": "feat(router): wire all 15 application routes and main.tsx entrypoint",
+            "files": [
+              "frontend/src/App.tsx (full)",
+              "frontend/src/main.tsx (full)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 116,
+        "member": "member3",
+        "branch": "docs/093-readme-api-and-startup-116",
+        "title": "docs: add frontend startup commands and API reference summary to README",
+        "commits": [
+          {
+            "message": "docs: complete README with frontend dev instructions and API summary",
+            "files": [
+              "README.md (slice:0.72:1.0)"
+            ]
+          }
+        ]
+      },
+      {
+        "pr_number": 118,
+        "member": "member3",
+        "branch": "docs/095-github-team-workflow-guide-118",
+        "title": "docs: add 3-member GitHub PR and commit workflow guide",
+        "commits": [
+          {
+            "message": "docs: add docs/GITHUB_TEAM_WORKFLOW.md instructions",
+            "files": [
+              "docs/GITHUB_TEAM_WORKFLOW.md (full)"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

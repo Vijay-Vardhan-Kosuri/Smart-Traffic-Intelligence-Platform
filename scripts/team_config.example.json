@@ -1,0 +1,24 @@
+{
+  "github_repo": "YOUR_GITHUB_USERNAME/smart-traffic-intelligence",
+  "base_branch": "main",
+  "delay_seconds": 1.5,
+  "merge_method": "merge",
+  "cleanup_remote_branches": false,
+  "members": {
+    "member1": {
+      "name": "Team Member 1 (Backend & RBAC Lead)",
+      "email": "member1@users.noreply.github.com",
+      "token_env": "GITHUB_TOKEN_1"
+    },
+    "member2": {
+      "name": "Team Member 2 (ML & Geospatial Lead)",
+      "email": "member2@users.noreply.github.com",
+      "token_env": "GITHUB_TOKEN_2"
+    },
+    "member3": {
+      "name": "Team Member 3 (Frontend UI/UX Lead)",
+      "email": "member3@users.noreply.github.com",
+      "token_env": "GITHUB_TOKEN_3"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+db.sqlite3
+backend/media/
+backend/ml_artifacts/*.joblib
+!backend/ml_artifacts/.gitkeep
+
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+npm-debug.log*
+
+# Workflow staging & state
+.git_workflow_staging/
+scripts/.workflow_state.json
+scripts/team_config.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
