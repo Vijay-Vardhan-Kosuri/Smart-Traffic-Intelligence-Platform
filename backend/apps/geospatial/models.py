@@ -52,6 +52,9 @@ class Location(models.Model):
         db_table = "geo_locations"
         unique_together = ("city", "name")
         ordering = ["name"]
+        indexes = [
+            models.Index(fields=["city", "zone_name"], name="idx_geo_loc_city_zone"),
+        ]
 
     def __str__(self):
         return f"{self.name} ({self.city.name})"
