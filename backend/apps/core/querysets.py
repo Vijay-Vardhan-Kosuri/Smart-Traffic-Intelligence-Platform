@@ -8,3 +8,6 @@ class ActiveCityScopedQuerySet(models.QuerySet):
 
     def for_city(self, city_id: int):
         return self.filter(city_id=city_id)
+
+    def open_incidents(self):
+        return self.exclude(status__in=["resolved", "dismissed"])
