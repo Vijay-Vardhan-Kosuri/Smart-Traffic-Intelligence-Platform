@@ -95,6 +95,10 @@ class Incident(models.Model):
     class Meta:
         db_table = "alerts_incidents"
         ordering = ["-created_at"]
+        indexes = [
+            models.Index(fields=["city", "status", "priority"], name="idx_inc_city_stat_prio"),
+            models.Index(fields=["assigned_to", "status"], name="idx_inc_officer_stat"),
+        ]
 
 
 class IncidentAssignment(models.Model):
