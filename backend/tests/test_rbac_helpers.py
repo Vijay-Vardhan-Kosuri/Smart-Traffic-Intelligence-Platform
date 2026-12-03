@@ -3,6 +3,7 @@ from django.test import SimpleTestCase
 from apps.accounts.validators import validate_role_slug
 from apps.accounts.permissions_matrix import get_rbac_matrix_summary
 from apps.accounts.sanitizers import normalize_profile_payload
+from apps.accounts.tokens import compute_reset_expiry
 
 
 class RBACHelperUnitTests(SimpleTestCase):
@@ -16,3 +17,4 @@ class RBACHelperUnitTests(SimpleTestCase):
         self.assertEqual(len(summary["roles"]), 6)
         cleaned = normalize_profile_payload({"full_name": "  Arjun Rao  ", "phone": " 9999999999 "})
         self.assertEqual(cleaned["full_name"], "Arjun Rao")
+        self.assertIsNotNone(compute_reset_expiry())
