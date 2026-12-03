@@ -29,3 +29,6 @@ class Report(models.Model):
     class Meta:
         db_table = "reports_generated"
         ordering = ["-created_at"]
+        indexes = [
+            models.Index(fields=["report_type", "file_format", "-created_at"], name="idx_rep_type_fmt_dt"),
+        ]
