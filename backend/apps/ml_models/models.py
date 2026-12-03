@@ -84,6 +84,9 @@ class ModelVersion(models.Model):
         db_table = "ml_model_versions"
         unique_together = ("ml_model", "version_tag")
         ordering = ["-created_at"]
+        indexes = [
+            models.Index(fields=["approval_status", "is_active"], name="idx_ml_ver_status_active"),
+        ]
 
 
 class ModelTrainingRecord(models.Model):
