@@ -51,4 +51,5 @@ class TrafficObservation(models.Model):
         indexes = [
             models.Index(fields=["road_segment", "observed_at"]),
             models.Index(fields=["city", "congestion_level"]),
+            models.Index(fields=["city", "hour_of_day", "is_weekend"], name="idx_traf_city_hr_wknd"),
         ]
